@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 1,
+  "environment": "production",
+  "enabled": true,
+  "minimumSupportedVersionCode": 1,
+  "recommendedVersionCode": 1,
+  "forceUpdate": false,
+  "maintenanceMode": false,
+  "ads": {
+    "enabled": false,
+    "nativeHome": false,
+    "nativeTools": false,
+    "bannerEnabled": false,
+    "interstitialEnabled": false,
+    "rewardedEnabled": false,
+    "appOpenEnabled": false,
+    "operationsBetweenInterstitials": 4,
+    "minutesBetweenInterstitials": 5,
+    "maximumInterstitialsPerSession": 3,
+    "rewardedUnlockDurationMinutes": 30,
+    "appId": "",
+    "bannerUnitId": "",
+    "nativeUnitId": "",
+    "interstitialUnitId": "",
+    "rewardedUnitId": "",
+    "appOpenUnitId": ""
+  },
+  "paywall": {
+    "enabled": true,
+    "showMonthly": true,
+    "showAnnual": true,
+    "showLifetime": true,
+    "defaultPlan": "annual",
+    "trialEnabled": false,
+    "promotionEnabled": false
+  },
+  "packageName": "com.documently.pdf.huaweiapps",
+  "store": "huawei",
+  "features": {
+    "ocr": true,
+    "pdfCompression": true,
+    "redaction": true,
+    "cloudBackup": false,
+    "digitalCertificates": false,
+    "aiFeatures": false
+  },
+  "reviewPrompt": {
+    "enabled": false,
+    "minimumSessions": 4,
+    "minimumSuccessfulOperations": 3,
+    "cooldownDays": 90
+  },
+  "links": {}
+}
